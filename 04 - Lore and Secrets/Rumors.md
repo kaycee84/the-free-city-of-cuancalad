@@ -1,0 +1,4 @@
+|  District | Rumor                                                                                                                                                                                                      |
+| --------: | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Brinehook | An elderly Eladrin residing in one of Brinehook's oldest homes has an entrance to the Sunken City in her basement. The extent of her knowledge of the passages beneath her home remains to be established. |
+|           |                                                                                                                                                                                                            |
