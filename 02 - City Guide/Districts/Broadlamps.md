@@ -1,11 +1,10 @@
 ---
 title: Broadlamps
-audience: GM
+audience: Players
 tags:
   - district
   - active
 ---
-
 ## Table of Contents
 
 - [[#District Description]]
@@ -38,35 +37,59 @@ As workers finish their shifts elsewhere, the district comes alive. People arriv
 
 ## Points of Interest
 
-- Neighborhood name
-  - Point of interest (replace with a wiki-link to the relevant note or heading)
-- Neighborhood name
-  - Point of interest
-- Neighborhood name
-  - Point of interest
-- Neighborhood name
-  - Point of interest
+- **Playhouse Quarter**
+  - Grand Lyric Theatre
+  - Stagewright Hall
+  - Quarter Prop & Lamp
+  - [[Broadlamp Playhouse Row]]
+- **Greenroom Lanes**
+  - The Last Curtain
+  - Greenroom Society rooms
+  - Moth & Needle costume repair
+- **Blackbird Court**
+  - Blackbird Rooms
+  - Inkpot Alley café
+  - The Crooked Poster printer
+- **Lampfield Quarter**
+  - Lampfield — home of the Broadlamp Larks
+  - Larks Supporters Hall
+  - Half-Time Pie Window
+- **Other district locations**
+  - [[Broadlamp Arts Assembly - Venue|Broadlamp Arts Assembly venue]]
+  - The Glasshouse Playhouse
+  - The Copper Harp Music Hall
+  - The Copper Ring — licensed prizefighting
+  - The Broadlamp Review
 
 ## Current Vibes
 
-*Describe the district's present mood, street activity, daily routines, local gossip, sporting news, and the concerns occupying residents.*
+The district is doing good business. Crowds fill the main streets in the evenings, and on busy nights people spill out of theaters and restaurants at much the same time. New performers are constantly arriving in search of engagements, and boardinghouse rooms near the playhouses are becoming expensive. The smaller companies, however, are struggling to keep their productions running as venue rents and production costs rise.
+
+The reviews are a favorite subject of discussion. A poorly received show can make a month's work disappear, while a sharp satirical performance can leave its subject furious and the audience delighted. Blackbird Court's printers are watching the growing number of libel complaints. In Lampfield Quarter, residents welcome the money brought by Larks supporters, though they are less fond of the noise and the rubbish left after matches. For a visitor, the place remains an excellent evening out; the people working there are usually hoping for a good audience and a decent night's pay.
 
 ### Pressure
 
-*Describe developing conflicts, the NPCs and factions involved, their competing objectives, public opinion, and the consequences if tensions escalate. Distinguish rumors from established events.*
+Madame Celestine Arbour is pressing for sensible venue regulation and protections for performers, while smaller producers worry that costs and restrictions will leave the district to its richest patrons. The Greenroom Society and backstage workers have reason to organize when short engagements or canceled runs leave them out of pocket. Powerful public figures are increasingly willing to threaten legal action over satire.
+
+Captain Nadia Sorn faces the usual problems of a crowded nightlife district: theft, fraud, blackmail, disorderly crowds and disputes around gambling or adult establishments. Vesper Quill and the Brine Tide have contacts within the entertainment economy, where sensitive information can be valuable. Redcap activity may occasionally exploit a performance or public spectacle, but an ordinary scandal, a disputed wager or a performer needing help should be just as likely to draw the party into local affairs.
 
 ## Notable NPCs
 
-| Name | Role | Roleplaying Notes |
-| --- | --- | --- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-
+| Name                            | Role                                              | Roleplaying Notes                                                                                                                                       |
+| ------------------------------- | ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **[[Madame Celestine Arbour]]** | Broadlamp Councilor; theatrical producer          | Experienced in the business of entertainment. Interested in viable venues, performer protections and licensing that does not price small companies out. |
+| **[[Captain Nadia Sorn]]**      | Tidewatch precinct commander                      | Responsible for nightlife crowds, venue disputes and public safety. Treat a noisy evening as normal unless an actual problem arises.                    |
+| **[[Vesper Quill]]**            | Information broker; Brine Tide contact            | Elegant, dry and transactional. Asks who else knows something and distinguishes facts from suspicions before offering a price.                          |
+| **[[Emme Bray]]**               | Wardrobe supervisor and backstage labor organizer | Suggested portrayal: practical and unflappable. Notices the work needed to get a production ready and has little patience for unpaid overtime.          |
+| **[[Seraphine Voss]]**          | Social operator and patronage intermediary        | Warm, controlled and impeccably courteous. Remembers preferences, makes introductions and works through implication rather than blunt demands.          |
 ## Influential Factions
 
-| Faction | Local Influence | Current Agenda |
-| --- | --- | --- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| Faction                                         | Local Influence                 | Current Agenda                                                                                            |
+| ----------------------------------------------- | ------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| **[[Broadlamp Arts Assembly]]**                 | High — Cultural                 | Supports arts institutions, productions and professional connections across the entertainment district.   |
+| **The Greenroom Society and backstage workers** | Moderate/high — Labor/community | Provide professional contacts, mutual support and representation for people employed behind the scenes.   |
+| **Venue owners, producers and bookmakers**      | High — Commercial               | Seek profitable shows, steady audiences and viable licensing arrangements; not a unified faction.         |
+| **Printers, critics and satirists**             | Moderate/high — Cultural        | Publish reviews, advertisements and satire; influence audiences and reputations.                          |
+| **[[Tidewatch Constabulary]]**                  | High — Law enforcement          | Handles nightlife crime, public disorder and venue-related complaints.                                    |
+| **[[Brine Tide]]**                              | Covert — Criminal/information   | Uses contacts and sensitive information across the district; Vesper Quill is an established intermediary. |
+| **[[Cult of Ga - Redcaps]]**                    | Intermittent — Subversive       | Occasionally exploits satire and public spectacle for agitation or recruitment.                           |

@@ -1,6 +1,6 @@
 ---
 title: Far Lanterns
-audience: GM
+audience: Players
 tags:
   - district
   - active
