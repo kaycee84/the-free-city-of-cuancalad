@@ -1,0 +1,7 @@
+The Ashen Veil is an underground network of magical practitioners operating outside Cuancalad's established arcane licensing laws. Its members include unlicensed healers, disgraced scholars, independent researchers, and those willing to perform magical services prohibited by the Arcane Registry and Patent House.
+
+The Veil has no central headquarters or unified leadership. Its practitioners operate from concealed clinics, private laboratories, and rented workspaces throughout Cinderbank, Orrery Hill, and the approaches to the Sunken City. **Meret Lorn** coordinates much of the network's charitable work, connecting people who cannot obtain conventional magical treatment with practitioners willing to help them.
+
+Not everyone associated with the Veil shares Lorn's convictions. Some provide affordable treatment to impoverished residents, while others exploit desperate patients, traffic in prohibited magical components, or conduct unethical experiments. Even its more principled members occasionally undertake questionable work to fund their charitable efforts.
+
+The Ashen Veil maintains professional connections with **Doctor Selka Mourn** and the **Glassmarked Compact**, although neither is subordinate to the other. Its principal institutional adversary is the Arcane Registry and Patent House, whose restrictions the Veil regards as excessively burdensome and, in some cases, unjust.

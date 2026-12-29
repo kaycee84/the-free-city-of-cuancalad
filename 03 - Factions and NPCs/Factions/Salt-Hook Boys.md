@@ -1,0 +1,9 @@
+The Salt-Hook Boys are a criminal organization with deep roots in **Brinehook**, drawing much of their membership from the district's fishing families, dockworkers, and waterfront tradesmen. Smuggling is their principal business, supplemented by the sale of stolen goods and protection rackets. They have no formal headquarters, instead conducting business in the back rooms of taverns, boat sheds, and private cellars throughout the district.
+
+Under the leadership of **Rowan Brack**, the Knives have cultivated a reputation for looking after their own. A family struggling to pay its bills might receive money from Brack, particularly if one of its members has been arrested or injured. Outside criminal organizations, especially those involved in human trafficking, are unwelcome in Brinehook. That generosity, however, can come with expectations. Accepting help from the Knives may leave a family indebted to people they would otherwise prefer to avoid.
+
+Brack exercises considerable influence over the organization, though individual crews operate with a fair amount of independence. The older members tend to respect established neighborhood customs, while some of the younger Knives are more ambitious and less restrained.
+
+[[Captain Niall Crowe]] of the Tidewatch has made dismantling Brack's smuggling operations a priority. His efforts are complicated by the Knives' standing among local residents. Even those who disapprove of the gang's activities are often reluctant to cooperate with investigations that could see their friends, relatives, or neighbors imprisoned.
+
+The Salt-Hook Boys are as much a product of Brinehook's poverty and neglected waterfront as they are a contributor to its troubles.
