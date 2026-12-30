@@ -66,7 +66,7 @@ Families rent spare bedrooms to travelers, shopkeepers sell familiar goods to ho
 
 A few streets removed from the waterfront, life is considerably more settled. Long Table is particularly lively in the evenings, when residents finish work and stop at neighborhood markets to purchase ingredients that can be difficult to find elsewhere in Cuancalad. Many businesses maintain close connections with their owners' homelands, importing newspapers, books, clothing, religious articles, and regional foods. News from abroad often arrives with the latest passenger vessel.
 
-Consulates are busy throughout the working week issuing travel documents, assisting foreign nationals, and receiving visiting delegates. Many students from Cuancalad University earn extra money tutoring children of dignitaries and translating correspondence.
+Consulates are busy throughout the working week issuing travel documents, assisting foreign nationals, and receiving visiting delegates. Many students from Verenthil University earn extra money tutoring children of dignitaries and translating correspondence.
 
  Residents are accustomed to strangers asking for directions finding themselves unable to get a seat at their favorite restaurant. Nevertheless, many of the families complaining about the crowds were themselves once passengers arriving beneath the colored lanterns.
 
