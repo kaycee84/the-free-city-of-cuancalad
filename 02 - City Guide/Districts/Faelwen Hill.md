@@ -19,7 +19,7 @@ tags:
 ## District Description
 
 > [!tip] Summary
-> Faelwen Hill is home to [[Cuancalad University|Silvias University]], where students from around the world come to study everything from law and medicine to engineering and applied magic. Laboratories, libraries, observatories and independent workshops make the district the center of Cuancalad's research and technical education. Much of the city's industrial progress begins with an idea proposed in one of its lecture rooms or tested in a workshop on the Hill.
+> Faelwen Hill is home to [[Verenthil University]], where students from around the world come to study everything from law and medicine to engineering and applied magic. Laboratories, libraries, observatories and independent workshops make the district the center of Cuancalad's research and technical education. Much of the city's industrial progress begins with an idea proposed in one of its lecture rooms or tested in a workshop on the Hill.
 >
 > It is also a university neighborhood, with cheap boardinghouses, coffee shops, booksellers and crowded taverns. A visitor is as likely to encounter a student trying to stretch their remaining coin until the end of term as a celebrated scholar with a new invention.
 
@@ -38,7 +38,7 @@ Engineering students bring practical problems from Keelreach and Cinderbank into
 ## Points of Interest
 
 - **University Quad**
-  - [[Cuancalad University|Silvias University]]
+  - [[Verenthil University|Verenthil University]]
   - College cloisters
   - Quadrangle coffee window
   - South Tutor’s Stair
@@ -83,13 +83,13 @@ Practitioners associated with the Glassmarked Compact operate outside some forma
 
 ## Influential Factions
 
-| Faction | Local Influence | Current Agenda |
-| --- | --- | --- |
-| **Silvias University ([[Cuancalad University]])** | High — Academic | Educates students, trains professionals and undertakes research while balancing public access with safety. |
-| **[[Grand Library of Ithrel]]** | High — Scholarly | Preserves collections, provides public access and controls restricted materials through formal procedures. |
-| **[[Arcane Registry and Patent House]]** | High — Regulatory | Handles arcane registration, patents, licensing and related technical oversight. |
-| **Students, learned societies and independent inventors** | Moderate/high — Academic/community | Share knowledge, organize lectures and seek affordable access to research facilities and housing. |
-| **Industrial patrons and research donors** | Moderate/high — Commercial | Fund useful research and seek inventions applicable to industry; their interests differ by project. |
-| **[[Glassmarked Compact]]** | Covert — Arcane | Connects practitioners operating outside established restrictions; associated with Selka Mourn. |
-| **[[Cult of Ga - Redcaps]]** | Intermittent — Subversive | Occasional anti-registry or anti-expert vandalism; copycats can complicate attribution. |
-| **[[Tidewatch Constabulary]]** | Moderate — Law enforcement | Investigates crimes and public-safety concerns within the Upper Precinct. |
+| Faction                                                   | Local Influence                    | Current Agenda                                                                                             |
+| --------------------------------------------------------- | ---------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| **[[Verenthil University]]**                              | High — Academic                    | Educates students, trains professionals and undertakes research while balancing public access with safety. |
+| **[[Grand Library of Ithrel]]**                           | High — Scholarly                   | Preserves collections, provides public access and controls restricted materials through formal procedures. |
+| **[[Arcane Registry and Patent House]]**                  | High — Regulatory                  | Handles arcane registration, patents, licensing and related technical oversight.                           |
+| **Students, learned societies and independent inventors** | Moderate/high — Academic/community | Share knowledge, organize lectures and seek affordable access to research facilities and housing.          |
+| **Industrial patrons and research donors**                | Moderate/high — Commercial         | Fund useful research and seek inventions applicable to industry; their interests differ by project.        |
+| **[[Glassmarked Compact]]**                               | Covert — Arcane                    | Connects practitioners operating outside established restrictions; associated with Selka Mourn.            |
+| **[[Cult of Ga - Redcaps]]**                              | Intermittent — Subversive          | Occasional anti-registry or anti-expert vandalism; copycats can complicate attribution.                    |
+| **[[Tidewatch Constabulary]]**                            | Moderate — Law enforcement         | Investigates crimes and public-safety concerns within the Upper Precinct.                                  |
