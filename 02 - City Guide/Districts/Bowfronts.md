@@ -19,7 +19,7 @@ tags:
 ## District Description
 
 > [!tip] Summary
->The Bowfronts is Cuancalad's wealthiest residential districts. Its tree-lined streets, public gardens, high fashioned shops, and brick townhouses are home to prosperous merchants, bankers, physicians, lawyers, and industrialists. Much of the district developed between the second and third centuries FC, as families who made their fortunes in the harbor began to move from less crowded neighborhoods.
+>The Bowfronts is Cuancalad's wealthiest residential district. Its tree-lined streets, public gardens, high fashioned shops, and brick townhouses are home to prosperous merchants, bankers, physicians, lawyers, and industrialists. Much of the district developed between the second and third centuries FC, as families who made their fortunes in the harbor began to move from more crowded neighborhoods.
 >
 >Bowfronts' prestige comes from commercial and professional wealth rather than its proximity to the noble houses. Museums, galleries, private clubs, and charitable institutions are supported by local patrons. The district is a desirable address for newly prosperous families as well as those whose names have carried weight in Cuancalad for generations.
 

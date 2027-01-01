@@ -19,7 +19,7 @@ tags:
 ## District Description
 
 > [!tip] Summary
-> Brinehook is one of the oldest and densly populated districts in Cuancalad. Much of its economy revolves around the harvesting [[Magic Items|Magic Items]] from the [[02 - City Guide/Points of Interest/Black Shoals|Black Shoals]]. Although considerably poorer than [[Bowfronts]] or [[Coppercrest]], Brinehook is a productive district with a strong commercial identity, an emerging class of successful small-business owners. 
+> Brinehook is one of the oldest and densly populated districts in Cuancalad. Much of its economy revolves around the harvesting [[Magic Items#Arcane Pearls|Arcane Pearls]] from the [[02 - City Guide/Points of Interest/Black Shoals|Black Shoals]]. Although considerably poorer than [[Bowfronts]] or [[Coppercrest]], Brinehook is a productive district with a strong commercial identity, an emerging class of successful small-business owners. 
 > 
 > Neighborhood taverns and temples play an important role in daily life as do back alley gambling halls and underground fighting rings. Residents take considerable pride in their district, although longstanding family rivalries, organized crime, and distrust of outside authority occasionally complicate neighborhood affairs.
 

@@ -21,7 +21,7 @@ tags:
 > [!tip] Summary
 > Giltglass is where the city's goods turn into gold. At its center stands the Great Giltglass Market Hall, a sprawling marketplace where food, textiles, tools, imported wares and local crafts change hands beneath a great glass roof. Smaller markets, warehouses, shops, auction houses and banks extend toward the waterfront, where merchants arrange the sale of cargo arriving from across the harbor.
 >
-> A person can spend a copper on lunch or commit a fortune to a shipload of merchandise without leaving the district. Giltglass draws everyone from household shoppers and street vendors to shipping agents, wealthy investors and people looking to sell something they would rather not explain.
+> A person can spend a copper on lunch or commit a fortune to a shipload of merchandise without leaving the district. Giltglass draws everyone from household shoppers and street vendors to shipping magnates, wealthy investors and people looking to sell something they would rather not explain.
 
 ### Architecture
 

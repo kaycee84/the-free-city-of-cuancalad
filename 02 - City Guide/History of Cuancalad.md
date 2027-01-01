@@ -25,7 +25,7 @@
 - **~140 BC:** Edrayne recognizes the harbor's strategic importance and the city's infamous navy. The Vaelthorne family rises to prominence as stewards of the Crown's interests.
 - **~3 BC:** Frustrated by excessive taxation and crown authority. Cuancalad and neighboring settlements rebel against Edrayne Crown.
 - **1 FC:** Cuancalad gains enduring authority over its local laws, courts, taxation, policing, and harbor administration while remaining within the Kingdom of Edrayne. The signing establishes the beginning of the modern calendar.
-- **29 FC:** A serious outbreak places enormous pressure on the city's healing and charitable institutions. Participating temples and civic authorities establish lasting agreements concerning medical care, burial, relief, and public service.
+- **29 FC:** A serious viral outbreak places enormous pressure on the city's healing and charitable institutions. Participating temples and civic authorities establish lasting agreements concerning medical care, burial, relief, and public service.
 - **112 FC:** A devastating waterfront fire destroys much of old Brinehook. Reconstruction introduces stricter building regulations, masonry firewalls, wider emergency access lanes, and improved firefighting provisions. The Black Beam memorial commemorates the victims.
 - **148 FC:** Verenthil University receives its charter and becomes the premier institution for arcane research in the region. Many revolutionary discoveries are made surrounding [[Magic Items#Arcane Pearls|Arcane Pearls]]
 - **186–224 FC:** The eastern harbor and Keelreach expand dramatically.
