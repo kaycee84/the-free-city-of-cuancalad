@@ -1,3 +1,12 @@
+---
+title: Suggested Backgrounds
+audience: Players
+tags:
+  - active
+  - player-guide
+---
+The following backgrounds provide some ideas to integrate your character into Cuancalad. This is by no means an exhaustive list, or something you need to abide by. Any published background is fair game.
+
 ## Acolyte
 
 You have spent your life in the service of a temple to a specific god or pantheon of gods. You act as an intermediary between the realm of the holy and the mortal world, performing sacred rites and offering sacrifices to conduct worshipers into the presence of the divine.
