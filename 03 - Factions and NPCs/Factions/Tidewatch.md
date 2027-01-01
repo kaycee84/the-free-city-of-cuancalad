@@ -1,3 +1,1 @@
-## Ducel Household
-
 
