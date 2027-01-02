@@ -49,7 +49,7 @@ Worship of [[03 - Factions and NPCs/NPCs/Thalasskyr|Thalasskyr]] is commonplace,
 	- [[Theaters#Tide and Oar Club|Tide and Oar Club]]
 - Salt Mile
 	- [[Shops#The Net and Nail|The Net and Nail]]
-	- [[Misc#Low Tide Rigging Co|Low Tide Rigging Co.]]
+	- [[Campaign/02 - City Guide/Points of Interest/Misc#Low Tide Rigging Co|Low Tide Rigging Co.]]
 - Blue Stairs
 	- [[02 - City Guide/Points of Interest/Government/Tidewatch|Brinehook Tidewatch HQ]]
 - Tidewalk

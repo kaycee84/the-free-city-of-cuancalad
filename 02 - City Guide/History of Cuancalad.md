@@ -32,7 +32,7 @@
 - **231–233 FC:** the Crown Duties Crisis reaffirms the Free City's internal fiscal and legal autonomy.
 - **247–281 FC:** Far Lanterns grows into the city's great international port-of-entry district.
 - **296 FC:** A large iron storage tank ruptured near Porter Street in Hallside Market, releasing thousands of barrels of black treacle into the surrounding streets.
-- **304 FC:** the Hammer March leads to landmark industrial-safety reforms.
+- **304 FC:** the Hammer March incident leads to landmark industrial-safety reforms.
 - **326 FC:** the Great Stormcall Surge transforms flood planning; later repairs expose sections of buried old Cuancalad. Many archeologists begin trying to uncover remnants of the Sunken City
 - **348 FC:** the Granite Gate Summit is held which deepens the Edrayne–Dhoram-Kel–Valandriel alliance.
 - **371 FC:** Union protests lead to reforms that introduce better working conditions for guild artisans and dock workers.

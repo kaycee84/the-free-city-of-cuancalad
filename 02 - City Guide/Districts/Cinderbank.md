@@ -81,7 +81,7 @@ Industrial growth is another source of conflict. Councilor Joric Bell and Branna
 
 | Faction | Local Influence | Current Agenda |
 | --- | --- | --- |
-| **[[Red Sashes]]** | High — Criminal | Maintains coercive local arrangements and competes for neighborhood influence. |
+| **[[Crimson Sashes]]** | High — Criminal | Maintains coercive local arrangements and competes for neighborhood influence. |
 | **[[Ward and Mutual Aid Networks]]** | High — Community | Organizes food, emergency relief, practical help and tenant support. |
 | **[[Machinists' Guild]]** | High — Trade | Advocates for safe machinery, skilled work and inspections. |
 | **Factory proprietors and industrial investors** | High — Industrial | Seek greater output and reliable contracts; interests vary across employers. |

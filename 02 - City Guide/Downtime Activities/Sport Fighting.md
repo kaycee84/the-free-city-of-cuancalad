@@ -237,7 +237,7 @@ Likely contacts and pressures include:
 
 - [[Tidewatch Constabulary]] and civic licensing offices
 - guild patrons and athletic societies
-- [[Salt-Hook Boys]], [[Red Sashes]], [[Midnight Ledger]], or another underworld sponsor
+- [[Salt-Hook Boys]], [[Crimson Sashes]], [[Midnight Ledger]], or another underworld sponsor
 - healers, bookmakers, trainers, printers, and venue owners
 
 ## Rank Benefits
